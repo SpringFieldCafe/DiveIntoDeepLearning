@@ -52,7 +52,7 @@ def train(lambd):
         if (epoch + 1) % 5 == 0:
             animator.add(epoch + 1, (d2l.evaluate_loss(net, train_iter, loss), d2l.evaluate_loss(net, test_iter, loss)))
 
-    print('w的L2范数是：', np.linalg.norm(w))
+    print('w  2范数是：', np.linalg.norm(w))
 
 
 train(lambd=0)
@@ -86,7 +86,7 @@ def train_concise(wd):
         if (epoch + 1) % 5 == 0:
             animator.add(epoch + 1, (d2l.evaluate_loss(net, train_iter, loss), d2l.evaluate_loss(net, test_iter, loss)))
 
-    print('w的L2范数是：', net[0].weight.data().norm())
+    print('w 2范数是：', net[0].weight.data().norm())
 
 
 train_concise(0)
