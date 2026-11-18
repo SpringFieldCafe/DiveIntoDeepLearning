@@ -12,15 +12,20 @@ d2l-zh.zip
 d2l-zh/
 
 # Personal experiment records and office lock files
+/School/doc/
 *.doc
 *.docx
 *.docm
+*.pdf
 ~$*.doc*
 实验记录/
 实验记录/**
 
 # Local notebooks, outputs, and datasets that may contain personal information
 *.ipynb
+!/notebooks/*.ipynb
+/others/AR.py
+/output/
 *.csv
 *.xlsx
 *.xls
@@ -47,3 +52,4 @@ token.json
 .idea/
 Thumbs.db
 Desktop.ini
+*.db
