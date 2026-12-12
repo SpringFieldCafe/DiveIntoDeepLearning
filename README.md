@@ -21,6 +21,13 @@
 
 可以直接打开 Notebook 查看保存的输出。重新训练时，从 `notebooks/` 打开文件，并选择装有实验依赖的 Python 内核。原运行环境为 Python 3.9、PyTorch 2.0.0（CUDA 11.8）、torchvision 0.15.1、d2l 0.17.6、NumPy 1.23.5 和 Matplotlib 3.7.2，也使用了 pandas 2.0.3、tqdm 和 IPython。部分对照实验使用 CUDA 和混合精度。首次运行会下载所需的公开数据。
 
+## 分支与提交
+
+- `HYZ` 用于日常开发。完成一项改动后，从 `HYZ` 向 `dev` 开 Pull Request。
+- `dev` 用于集成和验证。确认 Notebook 输出或文档改动后，从 `dev` 向默认分支 `main` 开 Pull Request。
+- `main` 保存可公开查看的稳定版本。合并时使用 merge commit 保留各项改动的提交记录。下一轮开发前，把 `dev` 的最新内容同步到 `HYZ`。
+- 提交前查看暂存区差异，并检查 Notebook 的输出和元数据。公开内容使用示例值，排除姓名、学号、班级、个人邮箱、电脑路径和凭据。Git 提交使用 GitHub 用户名和 `noreply` 邮箱。
+
 ## 来源与许可
 
 Notebook 在 Aston Zhang、Zachary C. Lipton、Mu Li 和 Alexander J. Smola 的[《动手学深度学习》中文第二版](https://zh.d2l.ai/)上补充了课程练习、图表和实验结果。每份 Notebook 开头链接到对应章节。教材派生文字按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 提供。教材构建配置列出了 CC BY-SA 4.0 和 MIT-0，中文源码仓库附有 Apache 2.0 许可。 [教材构建配置](https://github.com/d2l-ai/d2l-zh/blob/master/config.ini) · [中文源码许可](https://github.com/d2l-ai/d2l-zh/blob/master/LICENSE)
