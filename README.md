@@ -17,6 +17,8 @@
 | 09 从零实现循环神经网络 | [Notebook](notebooks/09-rnn-from-scratch.ipynb) | [报告](docs/labs/09-rnn-from-scratch.md) | 23 |
 | 10 序列到序列学习 | [Notebook](notebooks/10-seq2seq.ipynb) | [报告](docs/labs/10-seq2seq.md) | 19 |
 
+[2026 年 9 月实验归档](docs/labs/september-2026.md)记录了恢复的练习提交和 Notebook 图表的生成日期。
+
 ## 查看与运行
 
 可以直接打开 Notebook 查看保存的输出。重新训练时，从 `notebooks/` 打开文件，并选择装有实验依赖的 Python 内核。原运行环境为 Python 3.9、PyTorch 2.0.0（CUDA 11.8）、torchvision 0.15.1、d2l 0.17.6、NumPy 1.23.5 和 Matplotlib 3.7.2，也使用了 pandas 2.0.3、tqdm 和 IPython。部分对照实验使用 CUDA 和混合精度。首次运行会下载所需的公开数据。
